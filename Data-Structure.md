@@ -51,3 +51,5 @@ Field Name | Example Value | Description
 `size`|`16`|A size value for text. `16` means when the image is at 100% scale, the text will be 16px tall.
 
 It's this `Format` object where most of the magic happens. Eventually I'll have an editor for positioning the text in a panel, but for now the best thing to do is save changes to sampleComic.json and then watch the web browser auto-refresh with the updated values. It's a little tedious, I know, but it works!
+
+Continue to [[Build]]
