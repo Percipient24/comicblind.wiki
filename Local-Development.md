@@ -14,5 +14,6 @@ _\* (I looked for a good tutorial, but turned up empty.)_
 1. From the root directory of the repo, run `npm install`
 1. From the root directory of the repo, run `npm run serve`
 1. Open your web browser and navigate to `http://localhost:8000/webpack-dev-server/`
+1. When you're done working, press `Control C` to stop the server.
 
 Continue to [[Data Structure]]
